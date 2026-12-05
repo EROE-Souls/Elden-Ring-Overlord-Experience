@@ -1,0 +1,16 @@
+C:\Users\Кирилл\AppData\Local\Temp\claude\s\766145539102\scratchpad\gt\gt.exe
+C:\Users\Кирилл\AppData\Local\Temp\claude\s\766145539102\scratchpad\gt\gt.deps.json
+C:\Users\Кирилл\AppData\Local\Temp\claude\s\766145539102\scratchpad\gt\gt.runtimeconfig.json
+C:\Users\Кирилл\AppData\Local\Temp\claude\s\766145539102\scratchpad\gt\gt.dll
+C:\Users\Кирилл\AppData\Local\Temp\claude\s\766145539102\scratchpad\gt\gt.pdb
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.csproj.AssemblyReference.cache
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.AssemblyInfoInputs.cache
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.AssemblyInfo.cs
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.csproj.CoreCompileInputs.cache
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.csproj.Up2Date
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.dll
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\refint\gt.dll
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.pdb
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\gt.genruntimeconfig.cache
+C:\Users\Кирилл\OneDrive\Документы\MergeProject\1\tools\gemtags\obj\Release\net8.0\ref\gt.dll
